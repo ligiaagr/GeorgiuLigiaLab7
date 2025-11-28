@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GeorgiuLigiaLab7.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Image
+                Source="economic_icon.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="Icon economic-informatic" />
+
+            <Label
+                Text="Bun venit!"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Label
+                Text="Eu sunt Georgiu Ligia Debora, studentă la Facultatea de Științe Economice și Gestiunea Afacerilor."
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="Informații despre studentă și specializare" />
+
+            <Button
+                x:Name="CounterBtn"
+                Text="Apasă aici"
+                SemanticProperties.Hint="Numără de câte ori apeși butonul"
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Fill" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
